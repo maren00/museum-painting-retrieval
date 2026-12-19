@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-python>=4.9
+scikit-image>=0.22
+PyWavelets>=1.5
+matplotlib>=3.8
+# notebook only
+jupyter

@@ -1,0 +1,17 @@
+{
+  "title": "Museum Painting Retrieval",
+  "slug": "museum-painting-retrieval",
+  "tagline": "Finds which of 287 museum paintings appear in a photo, with classical computer vision, and says when one is not in the collection.",
+  "category": "Computer Vision",
+  "tags": ["image retrieval", "local features", "segmentation", "texture descriptors", "open-set recognition"],
+  "tech": ["Python", "OpenCV", "NumPy", "scikit-image", "PyWavelets", "Matplotlib"],
+  "highlights": [
+    "mAP@1 of 0.974 on 30 open-set photos with up to two paintings, noise, hue shifts and 10 unknown works",
+    "Rejection at 25 verified inliers: 3.3 % of known photos missed and no unknown accepted in a 60-photo simulated test",
+    "Two-painting segmentation with a mean F1 of 0.973, without training"
+  ],
+  "hero_image": "assets/matches.jpg",
+  "year": 2026,
+  "team_size": 4,
+  "featured": true
+}

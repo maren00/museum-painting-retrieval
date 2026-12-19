@@ -1,0 +1,16 @@
+# data and caches
+/data/
+/cache/
+/masks/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
